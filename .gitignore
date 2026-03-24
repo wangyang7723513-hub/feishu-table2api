@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+venv/
+ENV/
+*.log
+test_*.py
+fix_*.py
+需求.txt
+feishu-table-id.txt
+fields_order.json
